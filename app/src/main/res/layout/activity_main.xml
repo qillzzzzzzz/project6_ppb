@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/pinkSoft"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/inputNomor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Masukkan nomor telepon"
+        android:inputType="number"
+        android:padding="14dp"
+        android:textColor="@color/pinkText"
+        android:textColorHint="@color/pinkText"
+        android:background="@drawable/bg_edittext"/>
+
+    <Spinner
+        android:id="@+id/spinnerJenis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_spinner"
+        android:spinnerMode="dropdown"
+        android:textColor="@color/pinkText"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnCek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cek Nomor"
+        android:layout_marginTop="30dp"
+        android:padding="14dp"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/pinkButton"/>
+</LinearLayout>

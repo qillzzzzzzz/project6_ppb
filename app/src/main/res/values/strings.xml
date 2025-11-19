@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">project6</string>
+    <string-array name="jenis_nomor">
+        <item>School</item>
+        <item>Home</item>
+        <item>Work</item>
+        <item>Mobile</item>
+        <item>Other</item>
+    </string-array>
+
+</resources>
